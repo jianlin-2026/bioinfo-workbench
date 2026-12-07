@@ -1,0 +1,25 @@
+{
+  "name": "@rdkit/rdkit",
+  "version": "2026.9.3",
+  "license": "BSD-3-Clause",
+  "source": "https://registry.npmjs.org/@rdkit/rdkit/-/rdkit-2026.9.3.tgz",
+  "note": "MinimalLib 仅提供 2D 坐标；SMILES 初始 3D 由引擎 embed3d.js 生成",
+  "files": {
+    "RDKit_minimal.js": {
+      "bytes": 106303,
+      "sha256": "e6ba26be4e7c14935fade921d7576cb9a4f81741ad7575cc3e69435bf9330ed8"
+    },
+    "RDKit_minimal.wasm": {
+      "bytes": 7493201,
+      "sha256": "64836395649f16aa1247341f0ec6b2fabb023fd86f2e6a70744559c472e38dfb"
+    },
+    "RDKit_minimal.d.ts": {
+      "bytes": 9528,
+      "sha256": "47ae3b158c36cbee6c69ac240a086d4a9b3bc96fd32a631454ae18108b224c1b"
+    },
+    "RDKit_minimal.wasm.b64.js": {
+      "bytes": 9993555,
+      "sha256": "cf06939f847a1b21be691299dfb3e7615250c3775d1bde292ad5ffd74f5d8a72"
+    }
+  }
+}
